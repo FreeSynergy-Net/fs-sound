@@ -1,0 +1,29 @@
+# Blueprint of fs-sound (schema 2). Description-only package (rule 12: a program holds descriptions only).
+# Slice S1 (15.12.2026): the list of sound works and ONE sound work shown (name, licence name, duration), read only. Nothing plays yet: playing is a component of the media chain (card).
+# The module `sound` (repo fs-module-sound) is a README and a checklist today (MB-7): its kind SoundWork, its commands and forms are PLANNED. The keys below follow the naming of the sibling modules (picture, drawing) and are named in CHECKLIST.md as unconfirmed until the module has a catalog.
+schema = 2
+
+[program]
+name = "sound"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "sound"
+categories = ["Audio"]
+summary = { en = "Sounds and music", de = "Klänge und Musik" }
+description = { en = "Look through your sound works: name, licence and length.", de = "Die eigenen Klangwerke durchsehen: Name, Lizenz und Länge." }
+
+# The sound works: module sound (repo fs-module-sound; main holds README and CHECKLIST only; not a module yet).
+# Planned keys: sound.list, sound.get (read only in slice S1); forms rows and single-record.
+[[module]]
+name = "sound"
+kind = "standard"
+version = "0.0.1"
+
+[[type]]
+name = "SoundWork"
+module = "sound"
+
+[[frontend]]
+standard = "sound-library"
+layout = "forms/S1-library.toml"
+covers = "all"

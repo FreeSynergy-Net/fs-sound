@@ -1,0 +1,4 @@
+# Words of the sound program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+sound-title = FreeSynergy Sound
+sound-empty-title = No sounds yet
+sound-empty-text = A sound you make or receive shows up here.

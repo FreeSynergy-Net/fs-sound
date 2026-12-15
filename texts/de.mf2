@@ -1,0 +1,4 @@
+# Wörter des Klangprogramms (Unicode MessageFormat 2), ein Eintrag je Schlüssel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+sound-title = FreeSynergy Klang
+sound-empty-title = Noch keine Klänge
+sound-empty-text = Ein Klang, den du machst oder bekommst, erscheint hier.

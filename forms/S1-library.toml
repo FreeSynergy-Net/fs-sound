@@ -1,0 +1,79 @@
+# forms description of the frontend "sound-library": the list of sound works and ONE sound work, read only (forms rows and single-record of the module sound).
+# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-paint/forms/P1-gallery.toml (MB-8, slice S1).
+# Commands are the PLANNED keys of the module sound: sound.list, sound.get. The module is a README and a checklist today (MB-7): nothing here can run before it has a catalog.
+# Words are text objects in texts/ (en, de).
+# UNVERIFIED against the real block catalog and against the module (neither exists yet): cards in CHECKLIST.md.
+schema = 4
+kind = "frontend"
+id = "sound-library"
+extends = "net.freesynergy.Sound"
+exec = "fs-forms-run"
+title = "sound-title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "sound@>=0.0.1, <0.1.0"
+
+# Source 1: the sound works (one row per work: name, length).
+[[source]]
+elem = "source:1"
+n = 1
+contract = "sound@>=0.0.1, <0.1.0"
+type = "SoundWork"
+scope = "rows"
+
+# Source 2: one sound work (name, licence name, length), the id comes from the selected row of source 1.
+[[source]]
+elem = "source:2"
+n = 2
+contract = "sound@>=0.0.1, <0.1.0"
+type = "SoundWork"
+scope = "single-record"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:9"
+kind = "standard-help"
+
+[[page]]
+elem = "page:sounds"
+page = "sounds"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "block:sounds/list"
+at = "side"
+block = "list"
+source = 1
+
+[[page.place]]
+elem = "block:sounds/main"
+at = "main"
+block = "detail-page"
+source = 2
+
+[[page.place]]
+elem = "block:sounds/empty"
+at = "empty"
+block = "empty-state"
+title = "sound-empty-title"
+text = "sound-empty-text"
+
+[[page.place]]
+elem = "block:sounds/partial"
+at = "partial"
+block = "partial-notice"
+
+[[view]]
+elem = "view:sounds"
+view = "library"
+
+# Sample data: open-media sources with their licences (card); defined once in the module sound, this window only points to it.
+[sample]
+seed = 47
+anchor = { month = "2026-12", zone = "Europe/Berlin" }
