@@ -29,7 +29,7 @@ elem = "source:2"
 n = 2
 contract = "sound@>=0.0.1, <0.1.0"
 type = "SoundWork"
-scope = "single-record"
+scope = "urn:fs-sample:single-record@1.3.0:1"
 
 [[menu]]
 elem = "menu:0"
@@ -48,7 +48,7 @@ navigation = "list-detail"
 [[page.place]]
 elem = "block:sounds/list"
 at = "side"
-block = "list"
+block = "grid"
 source = 1
 
 [[page.place]]
@@ -77,3 +77,52 @@ view = "library"
 [sample]
 seed = 47
 anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+[[sample.set]]
+source = 1
+form = "rows@^1.0.0"
+type = "SoundWork"
+
+[[sample.set]]
+source = 2
+form = "single-record@^1.2.0"
+type = "SoundWork"
+count = 1
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:sound-title/de"
+key = "sound-title"
+lang = "de"
+text = "FreeSynergy Klang"
+
+[[message]]
+elem = "message:sound-title/en"
+key = "sound-title"
+lang = "en"
+text = "FreeSynergy Sound"
+
+[[message]]
+elem = "message:sound-empty-title/de"
+key = "sound-empty-title"
+lang = "de"
+text = "Noch keine Klänge"
+
+[[message]]
+elem = "message:sound-empty-title/en"
+key = "sound-empty-title"
+lang = "en"
+text = "No sounds yet"
+
+[[message]]
+elem = "message:sound-empty-text/de"
+key = "sound-empty-text"
+lang = "de"
+text = "Ein Klang, den du machst oder bekommst, erscheint hier."
+
+[[message]]
+elem = "message:sound-empty-text/en"
+key = "sound-empty-text"
+lang = "en"
+text = "A sound you make or receive shows up here."
