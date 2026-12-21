@@ -39,3 +39,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Sound runner milestone 1 in pure Rust (cpal, symphonia, mousiki, flacenc, ebur128) plus the meters form; picture shows the level and a recording into files · First working sound milestone.
 - [ ] 21.12. Sound window with real sample · The window opens on the real host with the list as grid and a generated sample; take the module's own sample once it ships one
 - [ ] 21.12. Windows smoke test for sound · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
+- [ ] 21.12. Choose Opus or AV1 by numbers · Compare opus-rs, opus-decoder and craft-audio; decision 1 of the sound design is still open.
+- [ ] 21.12. Make main the default branch · The default-branch change of the sound base to main is an admin setting.
+- [ ] 21.12. Return the sound base to Opus · fs-sound-base was changed from Opus to Vorbis only because the decoder was missing; it returns to Opus after the decoder step.
