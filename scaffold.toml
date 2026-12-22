@@ -1,6 +1,6 @@
 # Blueprint of fs-sound (schema 2). Description-only package (rule 12: a program holds descriptions only).
 # Slice S1 (15.12.2026): the list of sound works and ONE sound work shown (name, licence name, duration), read only. Nothing plays yet: playing is a component of the media chain (card).
-# The module `sound` (repo fs-module-sound) is a README and a checklist today (MB-7): its kind SoundWork, its commands and forms are PLANNED. The keys below follow the naming of the sibling modules (picture, drawing) and are named in CHECKLIST.md as unconfirmed until the module has a catalog.
+# The module `sound` (repo fs-module-sound) is on main as a sheet (kind `Sound` extends `AudioObject`, host-served words, contract `sound` 0.1.0; no own Rust service). The forms below ask the contract range sound@>=0.1.0, <0.2.0; the sheet has no `duration` of its own (it comes from AudioObject).
 schema = 2
 
 [program]
@@ -20,7 +20,7 @@ kind = "standard"
 version = "0.0.1"
 
 [[type]]
-name = "SoundWork"
+name = "Sound"
 module = "sound"
 
 [[frontend]]

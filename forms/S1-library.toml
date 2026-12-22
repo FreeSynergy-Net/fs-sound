@@ -13,22 +13,22 @@ style = "default"
 
 [[requires]]
 elem = "requires:1"
-contract = "sound@>=0.0.1, <0.1.0"
+contract = "sound@>=0.1.0, <0.2.0"
 
 # Source 1: the sound works (one row per work: name, length).
 [[source]]
 elem = "source:1"
 n = 1
-contract = "sound@>=0.0.1, <0.1.0"
-type = "SoundWork"
+contract = "sound@>=0.1.0, <0.2.0"
+type = "Sound"
 scope = "rows"
 
 # Source 2: one sound work (name, licence name, length), the id comes from the selected row of source 1.
 [[source]]
 elem = "source:2"
 n = 2
-contract = "sound@>=0.0.1, <0.1.0"
-type = "SoundWork"
+contract = "sound@>=0.1.0, <0.2.0"
+type = "Sound"
 scope = "urn:fs-sample:single-record@1.3.0:1"
 
 [[menu]]
@@ -81,12 +81,12 @@ anchor = { month = "2026-12", zone = "Europe/Berlin" }
 [[sample.set]]
 source = 1
 form = "rows@^1.0.0"
-type = "SoundWork"
+type = "Sound"
 
 [[sample.set]]
 source = 2
 form = "single-record@^1.2.0"
-type = "SoundWork"
+type = "Sound"
 count = 1
 
 # Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
